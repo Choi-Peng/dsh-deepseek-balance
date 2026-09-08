@@ -1,6 +1,6 @@
 {
   "name": "@choi-p/dsh-deepseek-balance",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "DeepSeek account balance in the dsh web sidebar footer, with live config hot reload and an editable Settings → Plugins card.",
   "license": "MIT",
   "keywords": [
@@ -15,9 +15,9 @@
     "url": "https://github.com/Choi-Peng/dsh-deepseek-balance.git"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "^4.0.2",
-    "@deepseek-ai/dsh-settings": "^0.1.2-alpha.3",
-    "@deepseek-ai/schemastery": "^3.18.2"
+    "@deepseek-ai/cordis": ">=4.0.1 <5",
+    "@deepseek-ai/dsh-settings": ">=0.1.0-rc.7 <0.2.0",
+    "@deepseek-ai/schemastery": ">=3.18.1-rc.1 <4"
   },
   "publishConfig": {
     "access": "public"
@@ -35,7 +35,7 @@
   },
   "dsh": {
     "engines": {
-      "dsh": ">=0.1.2-alpha.3"
+      "dsh": ">=0.1.1-rc.2"
     },
     "bundle": {
       "patch": "./cordis.patch.yml"
