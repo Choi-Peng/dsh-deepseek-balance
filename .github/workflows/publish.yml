@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   publish:
-    name: Publish @choi-p/dsh-footer-order
+    name: Publish @choi-p/dsh-deepseek-balance
     runs-on: ubuntu-latest
 
     steps:
