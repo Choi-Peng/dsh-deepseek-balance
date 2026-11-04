@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "余额监控",
+    "description": "在 Settings 上方显示 DeepSeek 账户余额，并按币种预警阈值着色。"
+  }
+}

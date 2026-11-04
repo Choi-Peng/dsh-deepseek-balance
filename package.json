@@ -1,7 +1,7 @@
 {
   "name": "@choi-p/dsh-deepseek-balance",
-  "version": "0.5.2",
-  "description": "DeepSeek account balance in the dsh web sidebar footer, with live config hot reload and an editable Settings → Plugins card.",
+  "version": "0.6.1",
+  "description": "DeepSeek account balance in the dsh web sidebar footer, configured from a settings section on the plugin's own page in Settings → Plugins.",
   "license": "MIT",
   "keywords": [
     "deepseek",
@@ -15,9 +15,8 @@
     "url": "https://github.com/Choi-Peng/dsh-deepseek-balance.git"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": ">=4.0.1 <5",
-    "@deepseek-ai/dsh-settings": ">=0.1.0-rc.7 <0.2.0",
-    "@deepseek-ai/schemastery": ">=3.18.1-rc.1 <4"
+    "@deepseek-ai/cordis": ">=4.0.5",
+    "@deepseek-ai/schemastery": ">=3.18.5"
   },
   "publishConfig": {
     "access": "public"
@@ -31,11 +30,12 @@
     "./client": {
       "default": "./lib/client.js"
     },
+    "./locale/*.json": "./locale/*.json",
     "./package.json": "./package.json"
   },
   "dsh": {
     "engines": {
-      "dsh": ">=0.1.1-rc.2"
+      "dsh": ">=0.2.1-rc.1"
     },
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -46,12 +46,14 @@
         "@deepseek-ai/dsh-client-locale",
         "@deepseek-ai/dsh-client-ui-renderer",
         "@deepseek-ai/dsh-client-ui-sidebar",
-        "@deepseek-ai/dsh-client-ui-settings-plugins"
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
       ]
     }
   },
   "files": [
     "lib",
+    "locale",
     "cordis.patch.yml",
     "README.md",
     "LICENSE"

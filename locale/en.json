@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Balance Monitor",
+    "description": "Shows your DeepSeek account balance above Settings and colors it by per-currency warning thresholds."
+  }
+}
