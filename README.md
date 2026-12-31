@@ -110,4 +110,4 @@ dsh web --dump-config-schema | grep -A20 config
 
 ## License
 
-MIT
+[MITNC-1.1](./LICENSE) (MIT + No Capture; source-available, not OSI Open Source)
