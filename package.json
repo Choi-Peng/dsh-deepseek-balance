@@ -2,7 +2,7 @@
   "name": "@choi-p/dsh-deepseek-balance",
   "version": "0.6.1",
   "description": "DeepSeek account balance in the dsh web sidebar footer, configured from a settings section on the plugin's own page in Settings → Plugins.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "deepseek",
     "deepseek-harness",
